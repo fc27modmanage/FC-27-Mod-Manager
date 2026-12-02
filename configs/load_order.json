@@ -1,0 +1,9 @@
+{
+  "game": "EA Sports FC 27",
+  "titleUpdate": "TU-2.1.2",
+  "mods": [
+    { "priority": 1, "file": "realism_gameplay.fifamod", "enabled": true },
+    { "priority": 2, "file": "career_kits_2027.fifamod", "enabled": true },
+    { "priority": 3, "file": "stadium_turf_hd.fifamod", "enabled": true }
+  ]
+}
